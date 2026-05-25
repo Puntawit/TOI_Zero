@@ -1,0 +1,5 @@
+x = int(input())
+print("10 =",int(x/10))
+print("5 =",int(x%10/5))
+print("2 =",int(x%10%5/2))
+print("1 =",int(x%10%5%2))
